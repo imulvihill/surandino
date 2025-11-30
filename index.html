@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AndinoSur | Café de Especialidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+
+<body>
+  <div id="app">
+    <nav class="navbar">
+      <div class="logo">AndinoSur</div>
+      <div class="nav-links">
+        <a href="#home">Inicio</a>
+        <a href="#about">Trato Directo</a>
+        <a href="#catalog">Lotes</a>
+        <a href="#contact">Contacto</a>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-content fade-in-up">
+        <h1>Café Verde de <span class="highlight">Perú</span> a Argentina</h1>
+        <p>Conectando caficultores de especialidad con tostadores apasionados. Trazabilidad total, trato directo.</p>
+        <a href="#catalog" class="cta-button">Ver Lotes Disponibles</a>
+      </div>
+      <div class="hero-image-container fade-in-up" style="transition-delay: 0.2s;">
+        <img src="/images/hero.jpg" alt="Montañas de Perú" class="hero-image">
+      </div>
+      
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span style="font-size: 0.8rem; letter-spacing: 1px;">EXPLORAR</span>
+      </div>
+    </header>
+
+    <section id="about" class="section about-section fade-in-up">
+      <div class="container">
+        <h2>Trato Directo & Transparencia</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="icon">🤝</div>
+            <h3>Sin Intermediarios</h3>
+            <p>Negociamos directamente con los productores para asegurar precios justos.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">📍</div>
+            <h3>Trazabilidad 100%</h3>
+            <p>Conoce la finca, la altura y la historia detrás de cada grano.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">🌱</div>
+            <h3>Sostenibilidad</h3>
+            <p>Apoyamos prácticas agrícolas que respetan la biodiversidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section catalog-section fade-in-up">
+      <div class="container">
+        <h2>Nuestros Lotes</h2>
+        <p class="subtitle">Selección exclusiva de micro-lotes de alta puntuación.</p>
+        <div id="coffee-grid" class="coffee-grid">
+          <!-- Coffee cards will be injected here -->
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="fade-in-up">
+      <div class="container">
+        <p>&copy; 2024 AndinoSur. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Modal for Technical Sheet -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div class="modal-content">
+        <button id="close-modal" class="close-btn">&times;</button>
+        <div id="modal-body">
+          <!-- Dynamic Content -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
